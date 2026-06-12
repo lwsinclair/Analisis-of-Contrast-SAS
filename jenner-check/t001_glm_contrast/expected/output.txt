@@ -1,0 +1,21 @@
+                                                  Analysis of Contrast                                                  
+
+                         The GLM Procedure                         
+                     Dependent Variable: count                     
+
+Source          DF  Sum of Squares  Mean Square   F Value    Pr > F
+--------  --------  --------------  -----------  --------  --------
+package          3        32.87280     10.95760     94.58    <.0001
+Error            8         0.92680      0.11585                    
+
+Root MSE           0.34037    R-Square            0.9726
+Adj R-Sq            0.9623
+
+                    Contrast Results                     
+
+Contrast              DF  Contrast SS   F Value    Pr > F
+--------------  --------  -----------  --------  --------
+Kemasan vs Gas         1       9.9856     86.19    <.0001
+Vakum VS Gas           1       0.0722      0.62    0.4526
+
+

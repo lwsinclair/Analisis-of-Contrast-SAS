@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_glm_contrast",
+  "source_file": "Analysis of Contrast.sas",
+  "source_blob_sha": "dfcb93e670b0163b72dc6dc3457d19d6d52681d0",
+  "source_commit": "6e49c1ee2dced6bee2cba8c0c8c10d49699c9c7e",
+  "tier": "real_data",
+  "notes": "PROC GLM contrast analysis comparing 4 packaging treatments (kemasan) by bacterial count; inline DATALINES (12 obs, 4 groups x 3 replicates); fixed typo 'Pakage' -> 'Package' in second CONTRAST statement so both contrasts run; all data and logic from the original script"
+}
